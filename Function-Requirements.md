@@ -1,7 +1,7 @@
 # Functional Requirements
 
 ID | Requirement                            | Priority | Comment
-
+---| ---                                    | ---      | ---
 1  | Users should be able to create account | High     | None
 2  | Users should be able to login          | High     | None
 3  | Users should be able add drink recipes | High     | None
